@@ -87,6 +87,23 @@ phpunit
 vendor/
 
 #-------------------------
+# Node.js / Frontend Build
+#-------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Built CSS files (source files are tracked)
+public/css/app.css
+
+# Build artifacts
+dist/
+build/
+
+#-------------------------
 # IDE / Development Files
 #-------------------------
 
